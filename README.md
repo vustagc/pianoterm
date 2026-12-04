@@ -1,5 +1,8 @@
 # pianoterm
 
+> [!WARNING]
+> Moved to <https://codeberg.org/gustavc/pianoterm>
+
 Run shell commands from your piano
 
 ## Description
